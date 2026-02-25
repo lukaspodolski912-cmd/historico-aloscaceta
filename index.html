@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Histórico - Aloscaceta</title>
 
-    <!-- Fonte Poppins -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     
     <link rel="stylesheet" href="style.css">
@@ -17,6 +16,11 @@
         <div>
             <h1>Histórico - Luxxiene</h1>
             <p>Paciência • Persistência • Perseverança</p>
+            <nav style="margin-top: 15px;">
+                <a href="depoimentos.html" style="color: white; text-decoration: none; font-weight: 600; border-bottom: 2px solid rgba(255,255,255,0.3); transition: 0.3s;">
+                    Ver Depoimentos →
+                </a>
+            </nav>
         </div>
         <button id="toggleTheme">🌙</button>
     </div>
@@ -118,23 +122,38 @@
     </ul>
 </section>
 
+<section style="text-align: center; padding: 40px 10%;">
+    <a href="depoimentos.html" class="card" style="display: inline-block; text-decoration: none; color: inherit; width: 100%; max-width: 450px; border: 2px solid var(--primary); text-align: center;">
+        <h3 style="color: var(--primary); margin-bottom: 10px;">Mural de Depoimentos</h3>
+        <p>Confira os relatos e mensagens deixadas por colegas e amigos de jornada.</p>
+    </a>
+</section>
+
 <footer>
     <p>© 2026 Lkzspd • Construído com amor para eternizar esta pérola tão amada por todos</p>
 </footer>
+
 <script>
 const toggleBtn = document.getElementById("toggleTheme");
 const body = document.body;
+
+// Verifica se o usuário já tinha uma preferência de tema salva
+if(localStorage.getItem("theme") === "dark") {
+    body.classList.add("dark");
+    toggleBtn.textContent = "☀️";
+}
 
 toggleBtn.addEventListener("click", () => {
     body.classList.toggle("dark");
 
     if(body.classList.contains("dark")){
         toggleBtn.textContent = "☀️";
+        localStorage.setItem("theme", "dark");
     } else {
         toggleBtn.textContent = "🌙";
+        localStorage.setItem("theme", "light");
     }
 });
 </script>
 </body>
-
 </html>
