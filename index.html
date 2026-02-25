@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Histórico - Luxxiene</title>
+
+    <!-- Fonte Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-content">
+        <div>
+            <h1>Histórico - Luxxiene</h1>
+            <p>Paciência • Persistência • Perseverança</p>
+        </div>
+        <button id="toggleTheme">🌙</button>
+    </div>
+</header>
+
+<section class="sobre">
+    <h2>Quem sou eu</h2>
+    <p>
+        Meu nome é Kauan Chagas, tenho 15 anos, sou de Salvador, Bahia, Brasil e estudo no 
+        Instituto Federal de Educação, Ciência e Tecnologia em ensino técnico de Eletrônica 
+        como deficiente auditivo tendo o diagnóstico de surdez profunda bilateralmente e consequentemente 
+        implantado em 2006 e dedico-me à pratica em tempos livres desenvolvendo minhas habilidades tecnológicas 
+        já que pretendo fazer faculdade de Engenharia de Computação. Minhas características pessoais é que eu sou
+        uma pessoa muita engraçada e brincalhona, embora que em momentos críticos fico nervoso assim tomando ações 
+        precipitadas que deveriam ser tomadas com a cabeça fria. Minha pessoa é conceituada em ser honesto, imparcial, 
+        justo, rígido e recentemente frio.
+    </p>
+
+    <p>
+        Como todos militares, entrei no Agosto de 2018 para só ganhar moedas, 
+        mas com o tempo o objetivo dentro da instituição militar foi mudando, e 
+        eu não me importava sequer com a questão de pagamento, assim alcançando no 
+        Corpo Militar como Tenente, assim um dia depois, tive problemas no processo 
+        seletivo da Academia Militar das Agulhas Negras, onde tinha um treino marcado 
+        e os cadetes chegaram atrasadamente, eu como tenho a lema de que a perfeição não existe, 
+        um ex-comandante-geral dessa Academia Militar das Agulhas Negras doutrinava 
+        sob o aspecto de "perfeição" e eu acabei questionando o mesmo, assim posteriormente 
+        sendo demitido (23 Out 2018) por três crimes cometidos: Conduta Imprópria, Desrespeito e 
+        Insubordinação. Não tenho vergonha de esconder isso, foi um erro e eu amadureci com o erro onde 
+        muitos não fazem. Voltei recentemente nesse ano (2019) novamente no Corpo Militar e assim me 
+        auto-desligando (26 Fev 2019) como Aspirante a Oficial. Voltei 5 dias depois para Corpo Executivo 
+        comprando o cargo de Ministro-Geral e assim chegando por mérito ao Vice-Presidente. Assim tendo o direito 
+        de upar para Conselheiro atualmente. Assim sendo eu hoje atualmente. Ressaltando que essas foram minhas 
+        maiores carreiras militares na Polícia Militar Revolução Contra o Crime, tive outras mas não tantos 
+        impactantes como eu os citei nessa história.
+    </p>
+
+    <p>
+        Minhas características: honesto, imparcial, justo, rígido e recentemente mais frio.
+    </p>
+</section>
+
+<section class="timeline">
+    <h2>Minha História - Síntese</h2>
+
+    <div class="evento">
+        <span>Agosto 2018</span>
+        <p>Entrada na Polícia com objetivo inicial financeiro, que evoluiu para propósito e carreira.</p>
+    </div>
+
+    <div class="evento">
+        <span>Tenente</span>
+        <p>Alcancei minha maior patente no Corpo Militar.</p>
+    </div>
+
+    <div class="evento destaque">
+        <span>23 Out 2018</span>
+        <p>
+            Desligamento por Conduta Imprópria, Desrespeito e Insubordinação.
+            Erro assumido, aprendizado absorvido.
+        </p>
+    </div>
+
+    <div class="evento">
+        <span>26 Fev 2019</span>
+        <p>Auto-desligamento como Aspirante a Oficial.</p>
+    </div>
+
+    <div class="evento">
+        <span>Executivo</span>
+        <p>
+            Retorno como Ministro-Geral, chegando por mérito a Vice-Presidente
+            e atualmente Conselheiro.
+        </p>
+    </div>
+</section>
+
+<section class="companhias">
+    <h2>Companhias</h2>
+
+    <div class="cards">
+        <div class="card">Instrutores • Instrutor</div>
+        <div class="card">Supervisores • Supervisor</div>
+        <div class="card">Professores • Professor</div>
+        <div class="card">Treinadores • 1º Grau</div>
+        <div class="card">Organizadores de Rondas • Avaliador</div>
+        <div class="card">Centro de Formação de Oficiais • Professor</div>
+        <div class="card">Ordem Militar • Conselheiro</div>
+        <div class="card">Divisão Feminina • Recrutador</div>
+    </div>
+</section>
+
+<section class="honrarias">
+    <h2>Honrarias</h2>
+    <ul>
+        <li>Medalha de Honra</li>
+        <li>Especialização Intermediária</li>
+        <li>Melhor Vice-Presidente Geral - Março</li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2026 Lkzspd • Construído com amor para eternizar esta pérola tão amada por todos</p>
+</footer>
+<script>
+const toggleBtn = document.getElementById("toggleTheme");
+const body = document.body;
+
+toggleBtn.addEventListener("click", () => {
+    body.classList.toggle("dark");
+
+    if(body.classList.contains("dark")){
+        toggleBtn.textContent = "☀️";
+    } else {
+        toggleBtn.textContent = "🌙";
+    }
+});
+</script>
+</body>
+</html>
