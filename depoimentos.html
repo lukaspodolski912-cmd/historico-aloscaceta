@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Histórias - Aloscaceta</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Estilos específicos para a página de depoimentos para complementar o style.css */
+        .nav-links {
+            margin-top: 15px;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: 600;
+            border-bottom: 2px solid transparent;
+            transition: 0.3s;
+        }
+        .nav-links a:hover {
+            border-bottom: 2px solid white;
+        }
+        
+        .cta-section {
+            text-align: center;
+            background: var(--card);
+            margin: 40px 10%;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px var(--shadow);
+        }
+
+        .btn-form {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-form:hover {
+            background: var(--secondary);
+            transform: scale(1.05);
+        }
+
+        .depoimento-texto {
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .depoimento-autor {
+            font-weight: 700;
+            color: var(--primary);
+            display: block;
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-content">
+        <div>
+            <h1>Histórias</h1>
+            <p>Reconhecimento e amizades ao longo da jornada, feedbacks e etc. Adm tá com preguiça de descrever aqui.</p>
+            <nav class="nav-links">
+                <a href="index.html">← Voltar ao Início</a>
+            </nav>
+        </div>
+        <button id="toggleTheme">🌙</button>
+    </div>
+</header>
+
+<section class="sobre">
+    <h2>Sobre este Mural</h2>
+    <p>
+        Nesta página, reuni palavras de colegas, amigos e companheiros de farda que cruzaram o caminho
+        do nosso querido então presidente da Diretoria do Corpo Executivo e seus depoimentos sobre ele
+        durante toda a trajetória na RCC!
+    </p>
+</section>
+
+<section class="cards-container" style="padding: 0 10%;">
+    <h2>Mural de Mensagens</h2>
+    <div class="cards">
+        <div class="card">
+            <p class="depoimento-texto">
+                "Um amorzinho."
+            </p>
+            <span class="depoimento-autor">- s0viet-chief</span>
+        </div>
+
+        <div class="card">
+            <p class="depoimento-texto">
+                "Ditador."
+            </p>
+            <span class="depoimento-autor">- Sliker244</span>
+        </div>
+
+</section>
+
+<section class="cta-section">
+    <h2>Deixe sua história ou feedback sobre o Aloscaceta</h2>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdcD7xM8HleJv6rGXWXp81ZMgSEbNG4rCjRQOvCQQWDbE5d5w/viewform?usp=header" target="_blank" class="btn-form">Preencher Formulário</a>
+</section>
+
+<footer>
+    <p>© 2026 Lkzspd • Construído com amor para eternizar esta pérola tão amada por todos</p>
+</footer>
+
+<script>
+const toggleBtn = document.getElementById("toggleTheme");
+const body = document.body;
+
+// Verifica se já existia uma preferência de tema salva
+if(localStorage.getItem("theme") === "dark") {
+    body.classList.add("dark");
+    toggleBtn.textContent = "☀️";
+}
+
+toggleBtn.addEventListener("click", () => {
+    body.classList.toggle("dark");
+
+    if(body.classList.contains("dark")){
+        toggleBtn.textContent = "☀️";
+        localStorage.setItem("theme", "dark");
+    } else {
+        toggleBtn.textContent = "🌙";
+        localStorage.setItem("theme", "light");
+    }
+});
+</script>
+</body>
+</html>
